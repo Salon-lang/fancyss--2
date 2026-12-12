@@ -1,11 +1,11 @@
 {
-  "generated_at": 1796893238,
-  "date": "2026-12-10",
+  "generated_at": 1797072208,
+  "date": "2026-12-12",
   "source": "wc",
   "dat": {
     "geosite.dat": {
-      "md5": "d8e5f89349a22e42e6e88761a28219d7",
-      "size": 2842285
+      "md5": "6372b138e63fad20c75cb5b80bf62018",
+      "size": 2842867
     },
     "geoip.dat": {
       "md5": "9d0d7f9e6a34996a17aeb62b2de7aa28",
@@ -14,7 +14,7 @@
   },
   "site": {
     "ai": {
-      "total": 232
+      "total": 240
     },
     "apple-cn": {
       "total": 165
@@ -68,7 +68,7 @@
       "total": 891
     },
     "gemini": {
-      "total": 50
+      "total": 57
     },
     "gfw": {
       "total": 6709
@@ -113,7 +113,7 @@
       "total": 132
     },
     "proxy": {
-      "total": 25886
+      "total": 25888
     },
     "rotlist": {
       "total": 28
@@ -187,9 +187,9 @@
         "ai"
       ],
       "ip_assets": [],
-      "site_count": 232,
+      "site_count": 240,
       "ip_count": 0,
-      "total": 232
+      "total": 240
     },
     "openai": {
       "site_assets": [
@@ -214,9 +214,9 @@
         "gemini"
       ],
       "ip_assets": [],
-      "site_count": 50,
+      "site_count": 57,
       "ip_count": 0,
-      "total": 50
+      "total": 57
     },
     "telegram": {
       "site_assets": [
@@ -533,9 +533,9 @@
         "proxy"
       ],
       "ip_assets": [],
-      "site_count": 25886,
+      "site_count": 25888,
       "ip_count": 0,
-      "total": 25886
+      "total": 25888
     },
     "gfw": {
       "site_assets": [

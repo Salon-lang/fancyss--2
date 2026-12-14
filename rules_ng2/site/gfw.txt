@@ -907,6 +907,7 @@ domain:businessweek.com
 domain:businessweekly.com.tw
 domain:busu.org
 domain:busytrade.com
+domain:buygpt.pro
 domain:buzzfeed.com
 domain:buzzhand.com
 domain:buzzorange.com
@@ -1280,6 +1281,7 @@ domain:codeshare.io
 domain:codeskulptor.org
 domain:cofacts.tw
 domain:coffeemanga.to
+domain:cohere.com
 domain:coinbase.com
 domain:coinbene.com
 domain:coinegg.com
@@ -4659,6 +4661,7 @@ domain:pximg.net
 domain:python.com
 domain:python.com.tw
 domain:qbittorrent.org
+domain:qgcmz.com
 domain:qgirl.com.tw
 domain:qhigh.com
 domain:qi-gong.me
@@ -6160,6 +6163,7 @@ domain:w3s.link
 domain:wa.me
 domain:waffle1999.com
 domain:wahas.com
+domain:waifulabs.com
 domain:waikeung.org
 domain:wailaike.net
 domain:wainao.me
@@ -6482,6 +6486,7 @@ domain:xn--ngstr-lra8j.com
 domain:xn--noss43i.com
 domain:xn--oiq.cc
 domain:xn--p8j9a0d9c9a.xn--q9jyb4c
+domain:xn--tiq30f9x7a5ym3tz.com
 domain:xn--u2u927b.com
 domain:xn--vuqv2cf7wzyig79c.com
 domain:xnpool.com

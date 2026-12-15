@@ -1,11 +1,11 @@
 {
-  "generated_at": 1797239275,
-  "date": "2026-12-14",
+  "generated_at": 1797347175,
+  "date": "2026-12-15",
   "source": "wc",
   "dat": {
     "geosite.dat": {
-      "md5": "f95b31edf9283d03618fc559888c86ca",
-      "size": 2810956
+      "md5": "b338e7621702f0a50a390baf82f29169",
+      "size": 2811237
     },
     "geoip.dat": {
       "md5": "54031a6f9ab2044d186492da116ad1ce",
@@ -14,7 +14,7 @@
   },
   "site": {
     "ai": {
-      "total": 240
+      "total": 242
     },
     "apple-cn": {
       "total": 165
@@ -68,7 +68,7 @@
       "total": 891
     },
     "gemini": {
-      "total": 57
+      "total": 58
     },
     "gfw": {
       "total": 6714
@@ -86,7 +86,7 @@
       "total": 65
     },
     "media": {
-      "total": 1274
+      "total": 1275
     },
     "microsoft-cn": {
       "total": 189
@@ -98,7 +98,7 @@
       "total": 24
     },
     "networktest": {
-      "total": 1959
+      "total": 1960
     },
     "openai": {
       "total": 28
@@ -113,7 +113,7 @@
       "total": 132
     },
     "proxy": {
-      "total": 25888
+      "total": 25898
     },
     "rotlist": {
       "total": 28
@@ -140,7 +140,7 @@
       "total": 24
     },
     "youtube": {
-      "total": 177
+      "total": 178
     }
   },
   "ip": {
@@ -187,9 +187,9 @@
         "ai"
       ],
       "ip_assets": [],
-      "site_count": 240,
+      "site_count": 242,
       "ip_count": 0,
-      "total": 240
+      "total": 242
     },
     "openai": {
       "site_assets": [
@@ -214,9 +214,9 @@
         "gemini"
       ],
       "ip_assets": [],
-      "site_count": 57,
+      "site_count": 58,
       "ip_count": 0,
-      "total": 57
+      "total": 58
     },
     "telegram": {
       "site_assets": [
@@ -283,18 +283,18 @@
         "media"
       ],
       "ip_assets": [],
-      "site_count": 1274,
+      "site_count": 1275,
       "ip_count": 0,
-      "total": 1274
+      "total": 1275
     },
     "youtube": {
       "site_assets": [
         "youtube"
       ],
       "ip_assets": [],
-      "site_count": 177,
+      "site_count": 178,
       "ip_count": 0,
-      "total": 177
+      "total": 178
     },
     "netflix": {
       "site_assets": [
@@ -393,9 +393,9 @@
         "networktest"
       ],
       "ip_assets": [],
-      "site_count": 1959,
+      "site_count": 1960,
       "ip_count": 0,
-      "total": 1959
+      "total": 1960
     },
     "connectivity-check": {
       "site_assets": [
@@ -533,9 +533,9 @@
         "proxy"
       ],
       "ip_assets": [],
-      "site_count": 25888,
+      "site_count": 25898,
       "ip_count": 0,
-      "total": 25888
+      "total": 25898
     },
     "gfw": {
       "site_assets": [

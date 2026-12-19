@@ -1,26 +1,26 @@
 {
-  "generated_at": 1797637906,
-  "date": "2026-12-19",
+  "generated_at": 1797722578,
+  "date": "2026-12-20",
   "source": "wc",
   "dat": {
     "geosite.dat": {
-      "md5": "dc168fbeb6a3397710ed2ebe8a67165b",
-      "size": 2811439
+      "md5": "db620b3da700e405c2d66afb1810c320",
+      "size": 2806481
     },
     "geoip.dat": {
-      "md5": "54031a6f9ab2044d186492da116ad1ce",
-      "size": 127288
+      "md5": "a59fc485d0df6333670671f0a4180d8c",
+      "size": 127410
     }
   },
   "site": {
     "ai": {
-      "total": 244
+      "total": 252
     },
     "apple-cn": {
       "total": 165
     },
     "apple": {
-      "total": 1671
+      "total": 1668
     },
     "appletv": {
       "total": 8
@@ -74,13 +74,13 @@
       "total": 6714
     },
     "github": {
-      "total": 66
+      "total": 64
     },
     "google-cn": {
       "total": 112
     },
     "google": {
-      "total": 1079
+      "total": 968
     },
     "max": {
       "total": 65
@@ -92,7 +92,7 @@
       "total": 189
     },
     "microsoft": {
-      "total": 761
+      "total": 713
     },
     "netflix": {
       "total": 24
@@ -101,7 +101,7 @@
       "total": 1961
     },
     "openai": {
-      "total": 28
+      "total": 29
     },
     "paypal": {
       "total": 245
@@ -113,7 +113,7 @@
       "total": 132
     },
     "proxy": {
-      "total": 25902
+      "total": 25915
     },
     "rotlist": {
       "total": 28
@@ -122,7 +122,7 @@
       "total": 466
     },
     "social-media": {
-      "total": 627
+      "total": 625
     },
     "spotify": {
       "total": 25
@@ -145,9 +145,9 @@
   },
   "ip": {
     "cloudflare": {
-      "total": 899,
-      "ipv4": 820,
-      "ipv6": 79
+      "total": 910,
+      "ipv4": 830,
+      "ipv6": 80
     },
     "cn": {
       "total": 8948,
@@ -187,18 +187,18 @@
         "ai"
       ],
       "ip_assets": [],
-      "site_count": 244,
+      "site_count": 252,
       "ip_count": 0,
-      "total": 244
+      "total": 252
     },
     "openai": {
       "site_assets": [
         "openai"
       ],
       "ip_assets": [],
-      "site_count": 28,
+      "site_count": 29,
       "ip_count": 0,
-      "total": 28
+      "total": 29
     },
     "claude": {
       "site_assets": [
@@ -256,27 +256,27 @@
         "github"
       ],
       "ip_assets": [],
-      "site_count": 66,
+      "site_count": 64,
       "ip_count": 0,
-      "total": 66
+      "total": 64
     },
     "google": {
       "site_assets": [
         "google"
       ],
       "ip_assets": [],
-      "site_count": 1079,
+      "site_count": 968,
       "ip_count": 0,
-      "total": 1079
+      "total": 968
     },
     "apple": {
       "site_assets": [
         "apple"
       ],
       "ip_assets": [],
-      "site_count": 1671,
+      "site_count": 1668,
       "ip_count": 0,
-      "total": 1671
+      "total": 1668
     },
     "media": {
       "site_assets": [
@@ -414,26 +414,26 @@
         "cloudflare"
       ],
       "site_count": 76,
-      "ip_count": 899,
-      "total": 975
+      "ip_count": 910,
+      "total": 986
     },
     "social-media": {
       "site_assets": [
         "social-media"
       ],
       "ip_assets": [],
-      "site_count": 627,
+      "site_count": 625,
       "ip_count": 0,
-      "total": 627
+      "total": 625
     },
     "microsoft": {
       "site_assets": [
         "microsoft"
       ],
       "ip_assets": [],
-      "site_count": 761,
+      "site_count": 713,
       "ip_count": 0,
-      "total": 761
+      "total": 713
     },
     "scholar": {
       "site_assets": [
@@ -533,9 +533,9 @@
         "proxy"
       ],
       "ip_assets": [],
-      "site_count": 25902,
+      "site_count": 25915,
       "ip_count": 0,
-      "total": 25902
+      "total": 25915
     },
     "gfw": {
       "site_assets": [

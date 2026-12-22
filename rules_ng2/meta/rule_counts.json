@@ -1,11 +1,11 @@
 {
-  "generated_at": 1797810506,
-  "date": "2026-12-21",
+  "generated_at": 1797906085,
+  "date": "2026-12-22",
   "source": "wc",
   "dat": {
     "geosite.dat": {
-      "md5": "ec3873920e66bbd58da7ad122fef690d",
-      "size": 2805258
+      "md5": "c93071677ade56952e70d287b2a79675",
+      "size": 2805288
     },
     "geoip.dat": {
       "md5": "7735f422b917566e92338a23dd675754",
@@ -86,7 +86,7 @@
       "total": 65
     },
     "media": {
-      "total": 1277
+      "total": 1278
     },
     "microsoft-cn": {
       "total": 189
@@ -113,7 +113,7 @@
       "total": 132
     },
     "proxy": {
-      "total": 25924
+      "total": 25925
     },
     "rotlist": {
       "total": 28
@@ -283,9 +283,9 @@
         "media"
       ],
       "ip_assets": [],
-      "site_count": 1277,
+      "site_count": 1278,
       "ip_count": 0,
-      "total": 1277
+      "total": 1278
     },
     "youtube": {
       "site_assets": [
@@ -533,9 +533,9 @@
         "proxy"
       ],
       "ip_assets": [],
-      "site_count": 25924,
+      "site_count": 25925,
       "ip_count": 0,
-      "total": 25924
+      "total": 25925
     },
     "gfw": {
       "site_assets": [

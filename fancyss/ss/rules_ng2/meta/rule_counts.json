@@ -1,15 +1,15 @@
 {
-  "generated_at": 1798244980,
-  "date": "2026-12-26",
+  "generated_at": 1798329428,
+  "date": "2026-12-27",
   "source": "wc",
   "dat": {
     "geosite.dat": {
-      "md5": "2d465bbaa66ffb82c2d7bf7e69592ea7",
-      "size": 2805589
+      "md5": "482ade5007cb447cc2e1bf3eef861f96",
+      "size": 2806538
     },
     "geoip.dat": {
-      "md5": "7735f422b917566e92338a23dd675754",
-      "size": 127322
+      "md5": "3c120de306c3f78fe893c2129c8ce4bf",
+      "size": 127350
     }
   },
   "site": {
@@ -53,7 +53,7 @@
       "total": 28
     },
     "cryptocurrency": {
-      "total": 247
+      "total": 248
     },
     "discord": {
       "total": 12
@@ -80,7 +80,7 @@
       "total": 112
     },
     "google": {
-      "total": 968
+      "total": 969
     },
     "max": {
       "total": 65
@@ -113,7 +113,7 @@
       "total": 132
     },
     "proxy": {
-      "total": 25931
+      "total": 25967
     },
     "rotlist": {
       "total": 28
@@ -134,7 +134,7 @@
       "total": 39
     },
     "trackerslist": {
-      "total": 262
+      "total": 269
     },
     "twitter": {
       "total": 24
@@ -145,9 +145,9 @@
   },
   "ip": {
     "cloudflare": {
-      "total": 910,
-      "ipv4": 830,
-      "ipv6": 80
+      "total": 914,
+      "ipv4": 835,
+      "ipv6": 79
     },
     "cn": {
       "total": 8944,
@@ -265,9 +265,9 @@
         "google"
       ],
       "ip_assets": [],
-      "site_count": 968,
+      "site_count": 969,
       "ip_count": 0,
-      "total": 968
+      "total": 969
     },
     "apple": {
       "site_assets": [
@@ -414,8 +414,8 @@
         "cloudflare"
       ],
       "site_count": 76,
-      "ip_count": 910,
-      "total": 986
+      "ip_count": 914,
+      "total": 990
     },
     "social-media": {
       "site_assets": [
@@ -449,9 +449,9 @@
         "trackerslist"
       ],
       "ip_assets": [],
-      "site_count": 262,
+      "site_count": 269,
       "ip_count": 0,
-      "total": 262
+      "total": 269
     },
     "bybit": {
       "site_assets": [
@@ -467,9 +467,9 @@
         "cryptocurrency"
       ],
       "ip_assets": [],
-      "site_count": 247,
+      "site_count": 248,
       "ip_count": 0,
-      "total": 247
+      "total": 248
     },
     "paypal": {
       "site_assets": [
@@ -533,9 +533,9 @@
         "proxy"
       ],
       "ip_assets": [],
-      "site_count": 25931,
+      "site_count": 25967,
       "ip_count": 0,
-      "total": 25931
+      "total": 25967
     },
     "gfw": {
       "site_assets": [

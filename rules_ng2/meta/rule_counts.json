@@ -1,11 +1,11 @@
 {
-  "generated_at": 1798159057,
-  "date": "2026-12-25",
+  "generated_at": 1798244980,
+  "date": "2026-12-26",
   "source": "wc",
   "dat": {
     "geosite.dat": {
-      "md5": "7eb2d1e7f06f36d60c5ea5dd6a89d262",
-      "size": 2805575
+      "md5": "2d465bbaa66ffb82c2d7bf7e69592ea7",
+      "size": 2805589
     },
     "geoip.dat": {
       "md5": "7735f422b917566e92338a23dd675754",
@@ -113,7 +113,7 @@
       "total": 132
     },
     "proxy": {
-      "total": 25930
+      "total": 25931
     },
     "rotlist": {
       "total": 28
@@ -533,9 +533,9 @@
         "proxy"
       ],
       "ip_assets": [],
-      "site_count": 25930,
+      "site_count": 25931,
       "ip_count": 0,
-      "total": 25930
+      "total": 25931
     },
     "gfw": {
       "site_assets": [

@@ -1,37 +1,37 @@
 {
   "gfwlist": {
     "name": "gfwlist.gz",
-    "date": "2026-12-21 06:56",
-    "md5": "ea41c2227efefe272cebc420ae6b3f00",
-    "count": "6716"
+    "date": "2026-12-28 07:22",
+    "md5": "43e3d03f9a30e986d5846f616fd5cc86",
+    "count": "6748"
   },
   "chnlist": {
     "name": "chnlist.gz",
-    "date": "2026-12-21 06:56",
-    "md5": "9984acde0f52a2118819df7007116f95",
-    "count": "107997",
+    "date": "2026-12-28 07:22",
+    "md5": "e77d8addd4a9f4af2029daadc8984c76",
+    "count": "107887",
     "note": "merged from dnsmasq-china-list"
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-21 06:56",
-    "md5": "8f0682fb66b2135aa079eb563f646b00",
-    "count": "6900",
-    "count_ip": "357080504",
+    "date": "2026-12-28 07:22",
+    "md5": "90866fa1837f43e452137b374c61ed59",
+    "count": "6912",
+    "count_ip": "357091512",
     "source": "merged"
   },
   "chnroute6": {
     "name": "chnroute6.txt",
-    "date": "2026-12-21 06:56",
-    "md5": "24b097bdfded57708b8eb843b9208d52",
-    "count": "2044",
+    "date": "2026-12-28 07:22",
+    "md5": "075fc6aa85e21cd73009bb39dc8e0a38",
+    "count": "2047",
     "source": "apnic"
   },
   "adslist": {
     "name": "adslist.gz",
-    "date": "2026-12-21 06:56",
-    "md5": "81bfa090e78d73d696d40bcef885e36f",
-    "count": "111214",
+    "date": "2026-12-28 07:22",
+    "md5": "c6732e6790523138164e391d45c2c747",
+    "count": "113042",
     "source": "anti-ad",
     "url": "https://anti-ad.net/domains.txt"
   },

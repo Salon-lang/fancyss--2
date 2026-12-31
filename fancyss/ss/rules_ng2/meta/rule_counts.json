@@ -1,11 +1,11 @@
 {
-  "generated_at": 1798594258,
-  "date": "2026-12-30",
+  "generated_at": 1798679865,
+  "date": "2026-12-31",
   "source": "wc",
   "dat": {
     "geosite.dat": {
-      "md5": "88af509733ae99f82a3282f6ad10ac4c",
-      "size": 2806298
+      "md5": "31b3fb1d230aea724e1c7b67d531fc41",
+      "size": 2806495
     },
     "geoip.dat": {
       "md5": "d060c2d34ccd6bc5d5a6b794d19aba03",
@@ -14,7 +14,7 @@
   },
   "site": {
     "ai": {
-      "total": 259
+      "total": 260
     },
     "apple-cn": {
       "total": 165
@@ -65,7 +65,7 @@
       "total": 35
     },
     "games": {
-      "total": 914
+      "total": 915
     },
     "gemini": {
       "total": 64
@@ -83,10 +83,10 @@
       "total": 969
     },
     "max": {
-      "total": 65
+      "total": 66
     },
     "media": {
-      "total": 1296
+      "total": 1297
     },
     "microsoft-cn": {
       "total": 189
@@ -113,7 +113,7 @@
       "total": 132
     },
     "proxy": {
-      "total": 25988
+      "total": 25993
     },
     "rotlist": {
       "total": 28
@@ -187,9 +187,9 @@
         "ai"
       ],
       "ip_assets": [],
-      "site_count": 259,
+      "site_count": 260,
       "ip_count": 0,
-      "total": 259
+      "total": 260
     },
     "openai": {
       "site_assets": [
@@ -283,9 +283,9 @@
         "media"
       ],
       "ip_assets": [],
-      "site_count": 1296,
+      "site_count": 1297,
       "ip_count": 0,
-      "total": 1296
+      "total": 1297
     },
     "youtube": {
       "site_assets": [
@@ -321,9 +321,9 @@
         "max"
       ],
       "ip_assets": [],
-      "site_count": 65,
+      "site_count": 66,
       "ip_count": 0,
-      "total": 65
+      "total": 66
     },
     "primevideo": {
       "site_assets": [
@@ -384,9 +384,9 @@
         "games"
       ],
       "ip_assets": [],
-      "site_count": 914,
+      "site_count": 915,
       "ip_count": 0,
-      "total": 914
+      "total": 915
     },
     "networktest": {
       "site_assets": [
@@ -533,9 +533,9 @@
         "proxy"
       ],
       "ip_assets": [],
-      "site_count": 25988,
+      "site_count": 25993,
       "ip_count": 0,
-      "total": 25988
+      "total": 25993
     },
     "gfw": {
       "site_assets": [
